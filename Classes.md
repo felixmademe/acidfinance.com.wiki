@@ -27,13 +27,13 @@ _Operations:_
 * Change
 
 ## Income
-Inherits from "[Transaction]()"
+Inherits from "[Transaction](https://github.com/felixwetell/simple-finance/wiki/Classes#transaction)"
 _Attributes:_
 
 _Operations:_
 
 ## Expense
-Inherits from "[Transaction]()"
+Inherits from "[Transaction](https://github.com/felixwetell/simple-finance/wiki/Classes#transaction)"
 _Attributes:_
 
 _Operations:_
