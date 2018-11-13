@@ -1,3 +1,6 @@
+## Admin 
+Is this class necessary?
+
 ## User
 _Attributes:_
 * Username
@@ -37,7 +40,3 @@ Inherits from "[Transaction](https://github.com/felixwetell/simple-finance/wiki/
 _Attributes:_
 
 _Operations:_
-
-
-## Admin 
-Is this role necessary?
