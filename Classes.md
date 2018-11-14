@@ -3,6 +3,7 @@ Is this class necessary?
 
 ## User
 _Attributes:_
+* Id
 * Username
 * Email
 * Password
@@ -19,6 +20,7 @@ _Operations:_
 ## Transaction
 
 _Attributes:_
+* Id
 * Amount (int)
 * Monthly (boolean)
 * Created at
