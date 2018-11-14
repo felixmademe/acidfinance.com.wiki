@@ -23,6 +23,7 @@ _Attributes:_
 * Id
 * Amount (int)
 * Monthly (boolean)
+* UserId (foreign key)
 * Created at
 * Updated at
 
