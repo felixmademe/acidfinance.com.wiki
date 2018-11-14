@@ -17,10 +17,11 @@ _Operations:_
 * Register
 * Change information
 
-## Transaction
+## Income
 
 _Attributes:_
 * Id
+* Name
 * Amount (int)
 * Monthly (boolean)
 * UserId (foreign key)
@@ -32,16 +33,18 @@ _Operations:_
 * Remove
 * Change
 
-## Income
-Inherits from "[Transaction](https://github.com/felixwetell/simple-finance/wiki/Classes#transaction)"
-
-_Attributes:_
-
-_Operations:_
-
 ## Expense
-Inherits from "[Transaction](https://github.com/felixwetell/simple-finance/wiki/Classes#transaction)"
 
 _Attributes:_
+* Id
+* Name
+* Amount (int)
+* Monthly (boolean)
+* UserId (foreign key)
+* Created at
+* Updated at
 
 _Operations:_
+* Add
+* Remove
+* Change
