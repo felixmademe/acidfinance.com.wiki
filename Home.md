@@ -1,1 +1,1 @@
-Welcome to the simple-finance wiki!
+Welcome to the Acid Finance wiki!
